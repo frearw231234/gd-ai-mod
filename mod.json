@@ -1,0 +1,10 @@
+{
+  "geode": "4.0.0",
+  "gd": { "win": "2.2081" },
+  "id": "yourname.arena_ai_bridge",
+  "name": "Arena AI Bridge",
+  "version": "v0.1.0",
+  "developer": "yourname",
+  "description": "Places objects in the level editor from commands produced by an AI chat (via a local bridge).",
+  "tags": ["editor", "utility"]
+}
